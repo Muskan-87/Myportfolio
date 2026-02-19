@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#00f5ff;
+    text-shadow:0 0 12px #00f5ff;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#00f5ff;
+}
+
+/* HERO SECTION */
+.hero{
+    padding:80px 60px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:12px 28px;
+    background:#00f5ff;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* SKILLS CARD */
+.skills{
+    margin:40px 60px;
+    background:rgba(255,255,255,0.06);
+    padding:30px;
+    border-radius:15px;
+}
+
+.skills h2{
+    margin-bottom:15px;
+    color:#00f5ff;
+}

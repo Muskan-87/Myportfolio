@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Muskan Portfolio</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+/* HEADER */
+h1{
+    text-align:center;
+    padding:20px;
+    color:#22d3ee;
+    font-size:40px;
+}
+
+/* MAIN */
+.container{
+    max-width:900px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    padding:30px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* INFO */
+.info p{
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* LINKS */
+.links a{
+    display:block;
+    margin:15px 0;
+    text-decoration:none;
+    padding:12px;
+    background:#22d3ee;
+    color:#000;
+    border-radius:10px;
+    font-weight:bold;
+    text-align:center;
+    transition:0.3s;
+}
+
+.links a:hover{
+    background:#06b6d4;
+    transform:scale(1.05);
+}
+
+/* FORM */
+form input,form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#22d3ee;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#06b6d4;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .container{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>📩 Contact Me</h1>
+
+<div class="container">
+
+    <!-- LEFT -->
+    <div class="card info">
+        <h2>Hey 👋 I'm G. Muskan Anjum</h2>
+
+        <p>
+            💻 Frontend Developer | Full Stack Learner | Cloud Enthusiast
+        </p>
+
+        <p>
+            I love building creative web projects using HTML, CSS & JavaScript.
+            Feel free to connect with me for collaborations, internships or projects.
+        </p>
+
+        <div class="links">
+
+            <a href="https://www.linkedin.com/in/g-muskan-anjum-281948313"
+               target="_blank">
+                🔗 LinkedIn Profile
+            </a>
+
+            <a href="https://github.com/Muskan-87"
+               target="_blank">
+                💻 GitHub Profile
+            </a>
+
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="card">
+        <h2>Send Message ✉️</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message 🚀</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
